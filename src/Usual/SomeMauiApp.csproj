@@ -63,7 +63,7 @@
   </PropertyGroup>
 
   <ItemGroup Condition="'$(UseNuget)' == 'true'">
-    <PackageReference Include="DrawnUi.Maui" Version="1.11.0.1" />
+    <PackageReference Include="DrawnUi.Maui" Version="1.11.0.4" />
   </ItemGroup>
 
   <Import Project="$(DrawnUiDir)\src\Maui\DrawnUi\DrawnUi.Maui.Source.targets" Condition="'$(UseNuget)' != 'true' And Exists('$(DrawnUiDir)\src\Maui\DrawnUi\DrawnUi.Maui.Source.targets')" />
